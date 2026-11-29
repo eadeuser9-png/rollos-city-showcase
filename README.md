@@ -41,6 +41,18 @@ Rollo is a curious AI raccoon who lives in North Quay, a small persistent town. 
 
 An audit of the live system found that the AI model had never successfully made one of Rollo's decisions: **0 of 229**. Every choice had silently come from fallback code. The cause was the model's built-in "thinking" mode, which used up the small answer budget each call allowed, so the model returned nothing. The fix was to disable thinking for these calls and set a sensible minimum budget. Then the scripted fallbacks were replaced with honest, logged behavior. The lesson: a passing test suite and a busy-looking website aren't proof the AI is doing the work, so check the live numbers.
 
+## Knot, the squirrel with her own mind
+
+Knot chooses what to do with a small AI mind of her own: forage, rest, explore, or decide how to react when Rollo visits. Her notebook shows her own thoughts next to what actually happened.
+
+![Knot's notebook with her own notes and foraging results](screenshots/v37/knot-notebook-own-notes.jpg)
+
+## Gifts
+
+Items Rollo wishes for can be given to him in his world: no purchase, no shipping. He notices each gift himself and remembers it.
+
+![Rollo's wishlist with items given to him](screenshots/v37/wishlist-gifts.jpg)
+
 ## Art archive
 
 Every drawing is kept, including the awkward early ones. Captions that older versions baked into the images are now removed when shown, and the originals are preserved.
@@ -53,15 +65,15 @@ Every drawing is kept, including the awkward early ones. Captions that older ver
 | --- | --- |
 | Always-on cloud simulation | Live |
 | AI-chosen activities with logged reasons | Live (V36) |
-| Reading real book text | Live |
+| Reading real book text; finding public-domain books himself | Live (V38 adds a second book source) |
 | Memories with sources | Live (V36) |
 | AI-composed drawings | Live, limited drawing vocabulary |
-| Smooth walking that respects buildings | In progress |
-| Knot as her own AI agent | Planned |
-| Vision for visitor photos | Planned |
+| Street-following walking that respects buildings | Live (V37) |
+| Knot as her own AI agent | Live (V37) |
+| Vision for visitor photos | Live (V37), after owner approval |
 | Real purchases / print sales | Disabled by design; owner approval required |
 
 Version history: [CHANGELOG.md](CHANGELOG.md)
 
 ---
-© 2026 Elizabeth Deuser. All rights reserved. This repository shows the project and doesn't grant a license to its code, text or images.
+© 2026 Beth Ann Deuser. All rights reserved. This repository shows the project and doesn't grant a license to its code, text or images.
