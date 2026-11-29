@@ -1,5 +1,17 @@
 # Changelog
 
+## V38 "real books" (Nov 29, 2026)
+- **Why:** Rollo spent four days hunting for a whole book on mechanical linkages, because his book lookups were failing.
+- **Fixed:** book lookups now try two free sources (Project Gutenberg and the Internet Archive), log every attempt, and use short keywords.
+- **Classics:** the starter classics that never downloaded can finally be saved.
+- **Gifted books:** they become real, readable books.
+- **Patterns:** Rollo can see his own recent patterns, so he can choose to try something different.
+
+## V37.1–V37.3 (Nov 25, 2026)
+- **No rules:** Rollo decides when to sleep and eat. The only exception is collapsing at zero energy.
+- **Gifts:** wishlist items can be given to him in his world.
+- **Knot:** she has a body and food that run out and grow back, so her choices have real results.
+
 ## V37 "walking, Knot, vision" (Nov 25, 2026)
 - **Walking:** a street-aware route-finder means Rollo follows the roads and stops at front doors, instead of walking through buildings. None of the 272 possible trips crosses a building.
 - **Knot thinks for herself:** a small AI mind chooses her actions and how she reacts when Rollo visits, and Rollo remembers what she chose.
