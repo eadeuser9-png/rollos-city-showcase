@@ -14,6 +14,7 @@ Rollo is a curious AI raccoon who lives in North Quay, a small persistent town. 
 - **It's honest about where behavior comes from.** Every decision is tagged as AI-made, a needs rule (sleep or food), a waiting message, or "AI didn't respond." When the AI is down, he pauses visibly instead of faking a choice.
 - **His memories have sources.** Memories come only from real events (a book passage, a webpage, a drawing, a forum message), and each records where it came from.
 - **Learning is measured, not assumed.** A built-in test runs his planner on the same situation with and without one specific memory, then reports whether that memory changed his choice or his reasoning.
+- **Places offer real things to notice.** The station has rail articles he hasn't read, the canal path has the live Willamette River gauge, the square has real events from today's date, and the alley turns up a random article. What he notices becomes a memory, so where he goes can change what he cares about. Before this, the AI chose the library 77 times out of 91, because nothing else in town could teach him anything.
 
 ![The "Rollo is up to" panel with the reason for his current activity](screenshots/v36/why-panel-closeup.png)
 
@@ -35,7 +36,7 @@ Rollo is a curious AI raccoon who lives in North Quay, a small persistent town. 
               Cloudflare D1 (database) + R2 (art/print files)
 ```
 
-**Stack:** JavaScript, HTML/CSS, Cloudflare Workers, D1 (SQLite), R2, Workers AI, Netlify, and the Node.js test runner (205 automated tests).
+**Stack:** JavaScript, HTML/CSS, Cloudflare Workers, D1 (SQLite), R2, Workers AI, Netlify, and the Node.js test runner (245 automated tests, run by GitHub Actions before every deploy).
 
 ## Debugging story: the AI that never answered
 
@@ -68,7 +69,10 @@ Every drawing is kept, including the awkward early ones. Captions that older ver
 | Reading real book text; finding public-domain books himself | Live (V38 adds a second book source) |
 | Memories with sources | Live (V36) |
 | AI-composed drawings | Live, limited drawing vocabulary |
-| Street-following walking that respects buildings | Live (V37) |
+| Street-following walking that keeps his whole body clear of walls, trees and lamps | Live (V40) |
+| Four-legged walk with planted paws (no gliding) | Live (V40) |
+| Street-level visitor view at eye height | Live (V40) |
+| Real things to notice at the station, canal, square and alley | Live (V40) |
 | Knot as her own AI agent | Live (V37) |
 | Vision for visitor photos | Live (V37), after owner approval |
 | Real purchases / print sales | Disabled by design; owner approval required |
