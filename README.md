@@ -60,6 +60,14 @@ Every drawing is kept, including the awkward early ones. Captions that older ver
 
 ![Art archive showing drawings without baked-in captions](screenshots/v36/art-archive-no-caption-strips.jpg)
 
+## What he noticed today
+
+The home page shows the real things he found today, from his own memories, and one tap turns his day into a picture to share.
+
+![Today Rollo noticed card](screenshots/v41-2/today-rollo-noticed-card.png)
+
+![Share today picture](screenshots/v41-2/share-today-picture.png)
+
 ## Status
 
 | Area | Status |
@@ -68,7 +76,9 @@ Every drawing is kept, including the awkward early ones. Captions that older ver
 | AI-chosen activities with logged reasons | Live (V36) |
 | Reading real book text; finding public-domain books himself | Live (V38 adds a second book source) |
 | Memories with sources | Live (V36) |
-| AI-composed drawings | Live, limited drawing vocabulary |
+| Drawings from his own strokes, drawn in layers while he looks at the page | Live (V41, V41.1) |
+| "Today Rollo noticed" card and shareable picture of his day | Live (V41.2) |
+| He knows where he is when he decides | Live (V41.2) |
 | Street-following walking that keeps his whole body clear of walls, trees and lamps | Live (V40) |
 | Four-legged walk with planted paws (no gliding) | Live (V40) |
 | Street-level visitor view at eye height | Live (V40) |
